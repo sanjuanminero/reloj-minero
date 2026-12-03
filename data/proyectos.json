@@ -1,8 +1,8 @@
 {
   "meta": {
-    "version": "v14",
-    "fuente": "Datos verificados NI 43-101 / JORC / reportes corporativos, resoluciones oficiales y prensa especializada hasta el 30/08/2026",
-    "actualizado": "2026-08",
+    "version": "v15",
+    "fuente": "Datos verificados NI 43-101 / JORC / reportes corporativos, resoluciones oficiales y prensa especializada. Vicuña y proyectos principales actualizados al 03/12/2026; resto de la cartera, al 30/08/2026",
+    "actualizado": "2026-12",
     "nota": "Fuente única de datos. La consumen el sitio (index.html), el kiosko (kiosk.html) y los generadores de Instagram (ig/)."
   },
   "proyectos": [
@@ -185,7 +185,7 @@
       "metal": "Au/Ag/Zn",
       "depto": "Ullum",
       "frozen": false,
-      "desc": "Primera colada de oro el 2 de junio de 2026: 200 kg de doré con 500 oz Au y 6.000 oz Ag, procesados por toll milling en Casposo. En agosto de 2026 Challenger cortó ese acuerdo y anunció planta propia en Ullum: el procesamiento queda en pausa, se acopia mineral y el reinicio se proyecta para principios de 2029. PFS \"Master Hualilán\" (mayo 2026): CAPEX inicial US$266,9M, 135.000 oz AuEq/año, 14 años de vida. En agosto levantó A$85M y renovó el directorio, con Peter Marrone como presidente.",
+      "desc": "Primera colada de oro el 2 de junio de 2026: 200 kg de doré con 500 oz Au y 6.000 oz Ag, procesados por toll milling en Casposo. En agosto de 2026 Challenger cortó ese acuerdo y anunció planta propia en Ullum: el procesamiento queda en pausa, se acopia mineral y el reinicio se proyecta para principios de 2029. PFS \"Master Hualilán\" (mayo 2026): CAPEX inicial US$266,9M, 135.000 oz AuEq/año, 14 años de vida. En agosto levantó A$85M y renovó el directorio, con Peter Marrone como presidente. A fines de septiembre aseguró hasta US$30,3M de financiamiento para la primera fase con planta propia, con Yohann Bouchard como CEO interino.",
       "recursos": "2,8 Moz AuEq MRE (JORC). PFS: 1,84 Moz AuEq en la vida de mina, reservas probadas 62,86 Mt, NPV post-impuestos US$1.100M a US$3.500/oz. Exportaciones proyectadas US$2.700M.",
       "historial": [
         {
@@ -338,7 +338,7 @@
       "metal": "Cu",
       "depto": "Calingasta",
       "frozen": false,
-      "desc": "FS de octubre de 2025 (CAPEX US$3.170M), DIA de diciembre de 2024 y RIGI de septiembre de 2025 por US$2.700M. El 27 de agosto de 2026 cerró un préstamo senior garantizado de US$240M a 4 años y 12% anual (Sprott US$112M, Rob McEwen US$85M, otros US$43M) para ingeniería y obras tempranas. Société Générale asesora el project finance. La FID se corrió a mediados de 2027 y la primera producción a 2030. Presentó en agosto el informe ambiental de su línea eléctrica de 122 km y 220 kV hasta Calingasta (US$300M); la concesión de agua sigue pendiente.",
+      "desc": "FS de octubre de 2025 (CAPEX US$3.170M), DIA de diciembre de 2024 y RIGI de septiembre de 2025 por US$2.700M. El 27 de agosto de 2026 cerró un préstamo senior garantizado de US$240M a 4 años y 12% anual (Sprott US$112M, Rob McEwen US$85M, otros US$43M) para ingeniería y obras tempranas. Société Générale asesora el project finance. La FID se corrió a mediados de 2027 y la primera producción a 2030. Presentó en agosto el informe ambiental de su línea eléctrica de 122 km y 220 kV hasta Calingasta (US$300M); la concesión de agua sigue pendiente. En noviembre de 2026 McEwen Copper informó que el requerimiento total de financiamiento ya supera los US$4.000M y que la primera producción podría pasar de 2030 a 2031.",
       "recursos": "Reservas P&P 1.023 Mt a 0,453% Cu (10.200 Mlb). Recursos M&I 965,5 Mt a 0,255% Cu. 204.800 t Cu/año los primeros 5 años, 21 años de vida útil extensibles a 30.",
       "factores": [
         {
@@ -371,7 +371,7 @@
       "metal": "Au",
       "depto": "Jáchal",
       "frozen": false,
-      "desc": "RIGI oficializado en enero de 2026 (Res. 6/2026): US$519,6M de activos computables sobre una inversión total de US$665M, con plazo de ejecución al 31/12/2028. En agosto de 2026 arrancaron obras de infraestructura por más de US$15M y nueve meses de plazo —movimiento de suelos, geomembrana, ampliación de campamento y de la planta de reactivos— con unos 230 empleos nuevos. Construcción principal en 2027 y primera producción en 2029. Sería la séptima planta POX de oro del mundo.",
+      "desc": "RIGI oficializado en enero de 2026 (Res. 6/2026): US$519,6M de activos computables sobre una inversión total de US$665M, con plazo de ejecución al 31/12/2028. En agosto de 2026 arrancaron obras de infraestructura por más de US$15M y nueve meses de plazo —movimiento de suelos, geomembrana, ampliación de campamento y de la planta de reactivos— con unos 230 empleos nuevos. Construcción principal en 2027 y primera producción en 2029. Sería la séptima planta POX de oro del mundo. En noviembre de 2026 informó la mayor ley de oro de la historia de la mina, en el cuerpo Santiago: 1,80 m a 1.510 g/t Au y 1.250 g/t Ag.",
       "recursos": "~3 Moz Au en carbonatos profundos. 17 años adicionales de vida útil. Exportaciones estimadas US$26.500M entre 2030 y 2055.",
       "factores": [
         {
@@ -399,20 +399,16 @@
     {
       "nombre": "Vicuña / Josemaría",
       "etapa": "preproduccion",
-      "hora": "10:45",
+      "hora": "11:15",
       "empresa": "Vicuña Corp (Lundin Mining / BHP 50-50)",
       "metal": "Cu/Au/Ag",
       "depto": "Iglesia",
       "frozen": false,
-      "desc": "Technical Report integrado presentado en marzo de 2026: 70+ años de vida, 400.000 t Cu, 700.000 oz Au y 22 Moz Ag por año en los primeros 25, NPV post-impuestos US$9.500M. DIA actualizada en marzo (vida útil a ~25 años, 175.000 t/día). RIGI aprobado en junio y formalizado el 30 de julio por US$9.737M, con categoría PEELP y estabilidad fiscal por 40 años. El 29 de julio el ENReGE habilitó la línea de 500 kV Rodeo–Chaparro (167 km, US$800M, 100% privada) más 93 km en 220 kV hasta la mina. Movimiento de suelos ya iniciado: 1,1 Mt en el segundo trimestre. FID prevista para fin de 2026.",
-      "recursos": "22,3 Mt Cu + 37,2 Moz Au + 763 Moz Ag en la vida de mina (Josemaría + Filo del Sol). Etapa 1: US$7.100M de capital, primera producción 2030.",
+      "desc": "Decisión final de inversión aprobada: el 2 de diciembre de 2026 los directorios de Lundin Mining y BHP sancionaron la Etapa 1 por US$8.700M (100%, en dólares de enero de 2027), un 22% más que los US$7.100M estimados en febrero. El alcance es el rajo de Josemaría, una concentradora de 175.000 t/día, depósito de relaves, accesos, campamento, conexión a la red eléctrica y agua. La obra a gran escala se acelera desde el primer trimestre de 2027, con el hormigón de las fundaciones del molino en el segundo semestre; la primera producción está prevista para el segundo semestre de 2030. La ingeniería de detalle ronda el 50%, los molinos y sus motores ya están comprados y almacenados en San Juan, y el movimiento de suelos masivo y el camino norte de 220 km siguen en ejecución. Viene de un 2026 de permisos: DIA actualizada en marzo, RIGI PEELP por US$9.737M formalizado el 30 de julio y línea de 500 kV Rodeo–Chaparro habilitada el 29 de julio. A tener en cuenta: la FID no se apoya en un estudio de factibilidad con reservas (Josemaría no tiene reservas declaradas desde abril de 2025) y las etapas 2 y 3, que suman Filo del Sol, requieren estudios, permisos y una aprobación aparte; su prefactibilidad está prevista para 2027.",
+      "recursos": "22,3 Mt Cu + 37,2 Moz Au + 763 Moz Ag en la vida de mina (Josemaría + Filo del Sol, Technical Report de marzo de 2026). Etapa 1: US$8.700M de capital, ~200.000 t Cu, 350.000 oz Au y 1,7 Moz Ag por año en los primeros cinco años a plena producción. Sin reservas declaradas.",
       "factores": [
         {
-          "l": "Technical Report integrado (mar 2026)",
-          "v": 100
-        },
-        {
-          "l": "DIA actualizada 25 años (mar 2026)",
+          "l": "FID Etapa 1 aprobada (dic 2026)",
           "v": 100
         },
         {
@@ -420,12 +416,16 @@
           "v": 100
         },
         {
+          "l": "DIA actualizada 25 años (mar 2026)",
+          "v": 100
+        },
+        {
           "l": "Línea 500 kV habilitada (jul 2026)",
           "v": 75
         },
         {
-          "l": "FID + financiamiento",
-          "v": 55
+          "l": "Ingeniería de detalle (~50%)",
+          "v": 50
         }
       ]
     },
@@ -437,7 +437,7 @@
       "metal": "Cu/Mo",
       "depto": "Calingasta",
       "frozen": false,
-      "desc": "Recursos casi duplicados en mayo de 2026: 6.630 Mt contra 3.380 Mt en 2022, con 2.330 Mt medidas e indicadas a 0,49% Cu. La campaña 2025-26 sumó 21.246 m en 53 pozos e incluyó el primer sondaje direccionado de la minería argentina; se inauguraron dos puentes por US$15M. La factibilidad todavía no está completa y el RIGI por US$11.600M sigue en evaluación. Glencore ordenó su cola argentina: primero Alumbrera, después Agua Rica y recién entonces El Pachón. Construcción 2029, primera producción 2034.",
+      "desc": "Recursos casi duplicados en mayo de 2026: 6.630 Mt contra 3.380 Mt en 2022, con 2.330 Mt medidas e indicadas a 0,49% Cu. La campaña 2025-26 sumó 21.246 m en 53 pozos e incluyó el primer sondaje direccionado de la minería argentina; se inauguraron dos puentes por US$15M. La factibilidad todavía no está completa y el RIGI por US$11.600M sigue en evaluación: en octubre de 2026 Glencore obtuvo el de Agua Rica (MARA, Catamarca), no todavía el de El Pachón. Glencore ordenó su cola argentina: primero Alumbrera, después Agua Rica y recién entonces El Pachón. Construcción 2029, primera producción 2034.",
       "recursos": "6.630 Mt de recurso total; 2.330 Mt M&I a 0,49% Cu. Potencial de más de 500.000 t de cobre fino por año.",
       "factores": [
         {
@@ -470,7 +470,7 @@
       "metal": "Cu/Au/Mo",
       "depto": "Calingasta",
       "frozen": false,
-      "desc": "PEA de octubre de 2025: CAPEX US$1.590M, 48 años de vida, NPV US$2.000M y TIR 20,5%. En febrero de 2026 cerró un bought deal de C$40,25M para financiar la prefactibilidad. La campaña 2025-26 corrió con seis equipos y dejó resultados excepcionales: 936 m a 0,66% CuEq (con 194 m a 0,99%) y 1.339 m a 0,45% CuEq (con 500 m a 0,71%). Más de 40.000 m acumulados desde 2024 alimentan la actualización de recursos prevista para el tercer trimestre de 2026; la PFS se corrió a 2027 por ampliación de alcance. Nuton (Rio Tinto) mantiene su opción de US$250M por el 20%. Presentación al RIGI apuntada a fin de 2026 con CAPEX de US$1.600M.",
+      "desc": "PEA de octubre de 2025: CAPEX US$1.590M, 48 años de vida, NPV US$2.000M y TIR 20,5%. En febrero de 2026 cerró un bought deal de C$40,25M para financiar la prefactibilidad. La campaña 2025-26 corrió con seis equipos y dejó resultados excepcionales: 936 m a 0,66% CuEq (con 194 m a 0,99%) y 1.339 m a 0,45% CuEq (con 500 m a 0,71%). Más de 40.000 m acumulados desde 2024 alimentan la actualización de recursos prevista para el tercer trimestre de 2026; la PFS se corrió a 2027 por ampliación de alcance. Nuton (Rio Tinto) mantiene su opción de US$250M por el 20%. La campaña cerró en octubre de 2026 con una intersección de 1.728,9 m a 0,45% CuEq, que entra en la actualización de recursos. Presentación al RIGI apuntada a 2027 con CAPEX de US$1.600M.",
       "recursos": "7,7 Mt Cu + 6,4 Moz Au indicados (2022), en revisión. Open pit inicial y luego block caving subterráneo.",
       "factores": [
         {
@@ -1398,13 +1398,13 @@
           "c": "#2E8FE0"
         },
         {
-          "e": "RIGI + 500 kV + obras tempranas",
+          "e": "RIGI + 500 kV + FID (dic 2026)",
           "desde": 2026,
           "hasta": 2027,
           "c": "#2E8FE0"
         },
         {
-          "e": "Construcción etapa 1",
+          "e": "Construcción etapa 1 (US$8.700M)",
           "desde": 2027,
           "hasta": 2030,
           "c": "#7B35B8",
@@ -3030,7 +3030,7 @@
       "nombre": "Vicuña / Josemaría",
       "color": "#B86800",
       "metal": "Cu/Au/Ag",
-      "resumen": "El proyecto más grande de la historia minera argentina destrabó en 2026 sus dos cuellos de botella: la energía y el marco fiscal. Con la línea de 500 kV habilitada, el RIGI aprobado por US$9.737M y el movimiento de suelos en marcha, sólo falta la decisión final de inversión.",
+      "resumen": "El proyecto más grande de la historia minera argentina cerró 2026 con todo lo que le faltaba: energía, marco fiscal y, desde el 2 de diciembre, la decisión final de inversión por US$8.700M para la Etapa 1. Lo que queda hasta las 12:00 ya no son permisos ni directorios: es obra. La construcción a gran escala arranca en 2027 y la primera producción está prevista para el segundo semestre de 2030.",
       "hitos": [
         {
           "a": 2026,
@@ -3059,17 +3059,22 @@
         },
         {
           "a": 2026,
-          "e": "📋 FID prevista para fin de 2026",
+          "e": "🟢 FID Etapa 1 aprobada — US$8.700M (2 dic 2026)",
+          "t": "logrado"
+        },
+        {
+          "a": 2027,
+          "e": "🏗️ Obra a gran escala desde el 1T · hormigón del molino en el 2S",
           "t": "proximo"
         },
         {
           "a": 2027,
-          "e": "🏗️ Inicio de construcción etapa 1 (US$7.100M)",
+          "e": "📋 Prefactibilidad de las etapas 2 y 3 (Filo del Sol)",
           "t": "proyectado"
         },
         {
           "a": 2030,
-          "e": "⚙️ Primera producción",
+          "e": "⚙️ Primera producción (2° semestre)",
           "t": "proyectado"
         },
         {

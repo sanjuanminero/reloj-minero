@@ -1,5 +1,5 @@
 # RELOJ MINERO SAN JUAN — CONTEXTO COMPLETO PARA CLAUDE CODE
-**Cuenta:** @sanjuanminero · **Versión actual:** v14 · **Última actualización del contexto:** agosto 2026
+**Cuenta:** @sanjuanminero · **Versión actual:** v15 · **Última actualización del contexto:** diciembre 2026
 **Objetivo de esta sesión de Code:** automatizar (a) la publicación del sitio y (b) la generación de contenido para Instagram.
 
 > Este documento resume TODO lo trabajado en las sesiones previas (concepto, datos, diseño, generador de Instagram, publicación). Pegalo como `CONTEXTO.md` o `CLAUDE.md` en la raíz del repo para que Claude Code tenga el panorama completo desde el primer prompt.
@@ -84,7 +84,7 @@ Orden de render: `cierre → produccion → preproduccion → exploracion_avanza
 | El Pachón | Glencore | Cu/Mo | Calingasta | 08:00 |
 | Gualcamayo DCP | Minas Argentinas (AISA) | Au | Jáchal | 09:00 |
 | Los Azules | McEwen Copper | Cu | Calingasta | 10:30 |
-| Vicuña / Josemaría | Vicuña Corp (Lundin Mining / BHP 50-50) | Cu/Au/Ag | Iglesia | 10:45 |
+| Vicuña / Josemaría | Vicuña Corp (Lundin Mining / BHP 50-50) | Cu/Au/Ag | Iglesia | 11:15 |
 
 ### Exploración avanzada
 | Proyecto | Empresa | Metal | Depto | Hora |
@@ -450,3 +450,29 @@ Medianas por país (todos los minerales): **Argentina 19 · Chile 26 · Perú 31
 No se inventó ninguna fecha de construcción ni de producción. Quedaron sin proyectar: **MARA** y **Taca Taca** (Glencore y First Quantum no publicaron cronograma), **La Granja** (sin estudio de factibilidad tras 57 años) y **Norte Abierto**. Sus barras terminan en 2026, en la etapa donde realmente están.
 
 Cuando un yacimiento tenía explotación artesanal o colonial previa, la barra arranca en el **ciclo moderno verificable** y el dato histórico va en la `nota` — así el ranking de "años a producción" compara cosas comparables. Aplica a El Teniente, Chuquicamata, Los Pelambres, Antamina, Cerro Verde y Quebrada Blanca.
+
+---
+
+## 16. CHANGELOG v14 → v15 (diciembre 2026)
+
+Disparador: el 2 de diciembre de 2026 los directorios de Lundin Mining y BHP aprobaron la decisión final de inversión (FID) de la Etapa 1 de Vicuña.
+
+### Hora movida
+| Proyecto | v14 | v15 | Motivo |
+|---|---|---|---|
+| Vicuña / Josemaría | 10:45 | **11:15** | FID Etapa 1 por US$8.700M (100%, dólares de enero de 2027; +22% sobre los US$7.100M de febrero). Obra a gran escala desde el 1T 2027, hormigón del molino en el 2S 2027, primera producción 2S 2030. |
+
+Criterio: la FID es el último hito "de escritorio" y vale dos cuartos de hora. Quedan reservados **11:30** para la obra a pleno y **11:45** para la puesta en marcha. Vicuña sigue en `preproduccion`.
+
+Salvedad cargada en la ficha: la FID no se apoya en una factibilidad con reservas (Josemaría no tiene reservas declaradas desde abril de 2025) y las etapas 2 y 3 (Filo del Sol) requieren aprobación aparte; su prefactibilidad está prevista para 2027.
+
+### Sólo texto (sin cambio de hora)
+- **Los Azules**: financiamiento total requerido por encima de US$4.000M y primera producción que podría pasar de 2030 a 2031 (nov-2026).
+- **Gualcamayo DCP**: mayor ley de oro de la historia de la mina, 1,80 m a 1.510 g/t Au (cuerpo Santiago, nov-2026).
+- **Hualilán**: hasta US$30,3M de financiamiento para la primera fase con planta propia (sep-2026).
+- **El Pachón**: Glencore obtuvo el RIGI de Agua Rica/MARA (oct-2026); el de El Pachón sigue en evaluación.
+- **Altar**: cierre de campaña con 1.728,9 m a 0,45% CuEq (oct-2026); RIGI apuntado a 2027.
+
+### Otros cambios
+- `meta.version` → v15, `meta.actualizado` → 2026-12. Vicuña actualizada también en `gantt[]` (etiquetas) y `predicciones[]` (resumen e hitos).
+- **Los otros 21 proyectos NO se revisaron**: sus datos siguen al 30/08/2026. `meta.fuente` lo dice explícitamente.
