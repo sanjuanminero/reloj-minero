@@ -464,7 +464,7 @@ Disparador: el 2 de diciembre de 2026 los directorios de Lundin Mining y BHP apr
 
 Criterio: la FID es el último hito "de escritorio" y vale dos cuartos de hora. Quedan reservados **11:30** para la obra a pleno y **11:45** para la puesta en marcha. Vicuña sigue en `preproduccion`.
 
-Salvedad cargada en la ficha: la FID no se apoya en una factibilidad con reservas (Josemaría no tiene reservas declaradas desde abril de 2025) y las etapas 2 y 3 (Filo del Sol) requieren aprobación aparte; su prefactibilidad está prevista para 2027.
+Salvedad cargada en la ficha (precisada el 11/12/2026): Josemaría tuvo factibilidad con reservas (nov-2020) y EIA aprobado (abr-2022), pero ese estudio fue reemplazado por el informe integrado de Vicuña y sus reservas se desclasificaron el 15/04/2025; Lundin aclara que la FID no se basa en una factibilidad con reservas vigentes y las etapas 2 y 3 (Filo del Sol) requieren aprobación aparte; su prefactibilidad está prevista para 2027.
 
 ### Sólo texto (sin cambio de hora)
 - **Los Azules**: financiamiento total requerido por encima de US$4.000M y primera producción que podría pasar de 2030 a 2031 (nov-2026).
@@ -476,3 +476,7 @@ Salvedad cargada en la ficha: la FID no se apoya en una factibilidad con reserva
 ### Otros cambios
 - `meta.version` → v15, `meta.actualizado` → 2026-12. Vicuña actualizada también en `gantt[]` (etiquetas) y `predicciones[]` (resumen e hitos).
 - **Los otros 21 proyectos NO se revisaron**: sus datos siguen al 30/08/2026. `meta.fuente` lo dice explícitamente.
+
+### Correcciones de texto del 11/12/2026 (sin cambio de hora ni de versión)
+- **Vicuña / Josemaría**: la ficha ahora distingue la factibilidad de Josemaría de 2020 (reemplazada, reservas desclasificadas en abr-2025) de la falta de una factibilidad con reservas vigentes detrás de la FID.
+- **Los Azules** (predicciones): se reemplazó "el proyecto de cobre más avanzado de Argentina en permisos" por "el único proyecto de cobre de San Juan con factibilidad con reservas vigentes, DIA y RIGI aprobados", y se aclaró que FID mediados de 2027 y producción 2030 son objetivos de la compañía (posible corrimiento a 2031).

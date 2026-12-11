@@ -404,8 +404,8 @@
       "metal": "Cu/Au/Ag",
       "depto": "Iglesia",
       "frozen": false,
-      "desc": "Decisión final de inversión aprobada: el 2 de diciembre de 2026 los directorios de Lundin Mining y BHP sancionaron la Etapa 1 por US$8.700M (100%, en dólares de enero de 2027), un 22% más que los US$7.100M estimados en febrero. El alcance es el rajo de Josemaría, una concentradora de 175.000 t/día, depósito de relaves, accesos, campamento, conexión a la red eléctrica y agua. La obra a gran escala se acelera desde el primer trimestre de 2027, con el hormigón de las fundaciones del molino en el segundo semestre; la primera producción está prevista para el segundo semestre de 2030. La ingeniería de detalle ronda el 50%, los molinos y sus motores ya están comprados y almacenados en San Juan, y el movimiento de suelos masivo y el camino norte de 220 km siguen en ejecución. Viene de un 2026 de permisos: DIA actualizada en marzo, RIGI PEELP por US$9.737M formalizado el 30 de julio y línea de 500 kV Rodeo–Chaparro habilitada el 29 de julio. A tener en cuenta: la FID no se apoya en un estudio de factibilidad con reservas (Josemaría no tiene reservas declaradas desde abril de 2025) y las etapas 2 y 3, que suman Filo del Sol, requieren estudios, permisos y una aprobación aparte; su prefactibilidad está prevista para 2027.",
-      "recursos": "22,3 Mt Cu + 37,2 Moz Au + 763 Moz Ag en la vida de mina (Josemaría + Filo del Sol, Technical Report de marzo de 2026). Etapa 1: US$8.700M de capital, ~200.000 t Cu, 350.000 oz Au y 1,7 Moz Ag por año en los primeros cinco años a plena producción. Sin reservas declaradas.",
+      "desc": "Decisión final de inversión aprobada: el 2 de diciembre de 2026 los directorios de Lundin Mining y BHP sancionaron la Etapa 1 por US$8.700M (100%, en dólares de enero de 2027), un 22% más que los US$7.100M estimados en febrero. El alcance es el rajo de Josemaría, una concentradora de 175.000 t/día, depósito de relaves, accesos, campamento, conexión a la red eléctrica y agua. La obra a gran escala se acelera desde el primer trimestre de 2027, con el hormigón de las fundaciones del molino en el segundo semestre; la primera producción está prevista para el segundo semestre de 2030. La ingeniería de detalle ronda el 50%, los molinos y sus motores ya están comprados y almacenados en San Juan, y el movimiento de suelos masivo y el camino norte de 220 km siguen en ejecución. Viene de un 2026 de permisos: DIA actualizada en marzo, RIGI PEELP por US$9.737M formalizado el 30 de julio y línea de 500 kV Rodeo–Chaparro habilitada el 29 de julio. A tener en cuenta: Josemaría sí tuvo factibilidad con reservas (noviembre de 2020) y su informe de impacto ambiental fue aprobado en abril de 2022; la Etapa 1 se apoya en ese trabajo y en la ingeniería posterior. Pero ese estudio fue reemplazado en abril de 2025 por el informe técnico integrado de Vicuña y sus reservas se desclasificaron, así que la propia Lundin aclara que la FID no se basa en una factibilidad con reservas vigentes. Las etapas 2 y 3, que suman Filo del Sol, requieren estudios, permisos y una aprobación aparte; su prefactibilidad está prevista para 2027.",
+      "recursos": "22,3 Mt Cu + 37,2 Moz Au + 763 Moz Ag en la vida de mina (Josemaría + Filo del Sol, Technical Report de marzo de 2026). Etapa 1: US$8.700M de capital, ~200.000 t Cu, 350.000 oz Au y 1,7 Moz Ag por año en los primeros cinco años a plena producción. Sin reservas vigentes: las de la factibilidad de Josemaría de 2020 se desclasificaron en abril de 2025.",
       "factores": [
         {
           "l": "FID Etapa 1 aprobada (dic 2026)",
@@ -2982,7 +2982,7 @@
       "nombre": "Los Azules",
       "color": "#1A50A0",
       "metal": "Cu",
-      "resumen": "El proyecto de cobre más avanzado de Argentina en permisos, pero el reloj del calendario se corrió: la FID pasó de fin de 2026 a mediados de 2027 y la primera producción a 2030. El préstamo de US$240M de agosto compra el tiempo de ingeniería y obras tempranas hasta que cierre el project finance.",
+      "resumen": "El único proyecto de cobre de San Juan con factibilidad con reservas vigentes, DIA y RIGI aprobados; le faltan la decisión de inversión y el financiamiento, y el reloj del calendario se corrió: según la compañía, la FID pasó de fin de 2026 a mediados de 2027 y la primera producción se mantiene en 2030, aunque en noviembre de 2026 admitió que podría pasar a 2031. El préstamo de US$240M de agosto compra el tiempo de ingeniería y obras tempranas hasta que cierre el project finance.",
       "hitos": [
         {
           "a": 2024,
@@ -3021,7 +3021,7 @@
         },
         {
           "a": 2030,
-          "e": "⚙️ Primera producción de cátodos",
+          "e": "⚙️ Primera producción de cátodos (objetivo de la compañía; podría pasar a 2031)",
           "t": "proyectado"
         }
       ]
